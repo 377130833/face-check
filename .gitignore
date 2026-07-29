@@ -1,0 +1,13 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+
+# Training artifacts copied from the source workspace; not required to run app.py.
+models/best/
+models/checkpoints/
+models/*.pth
+models/*.json

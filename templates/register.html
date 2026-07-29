@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="panel">
+  <h1>用户注册</h1>
+  <form id="register-form">
+    <label>用户名<input name="username" required maxlength="64"></label>
+    <label>密码<input name="password" type="password" required minlength="6"></label>
+    <div class="capture-stage">
+      <video id="camera" autoplay muted playsinline></video>
+      <div class="face-guide">
+        <div class="guide-dial"></div><div class="guide-oval"></div><div id="direction-arrow" class="direction-arrow">●</div>
+      </div>
+    </div>
+    <p id="status">让脸部填满白色椭圆约三分之二，太小请靠近，遮住椭圆请后退。</p>
+    <p id="capture-hint" class="capture-hint">先正对摄像头，系统会依次提示转头方向。</p>
+    <button>开始录入人脸</button>
+  </form>
+  <a href="/login">已有账号，去登录</a>
+</section>
+{% endblock %}
